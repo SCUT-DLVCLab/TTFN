@@ -1,0 +1,13 @@
+# Install a matching PyTorch and torchvision build for the target device first.
+torch>=1.13
+torchvision>=0.14
+numpy>=1.23,<2
+Pillow>=9
+timm>=0.9,<1.1
+lmdb>=1.4
+yacs>=0.1.8
+scikit-learn
+# Install this before building albumentations and qudida from source (see README).
+opencv-contrib-python==4.10.0.84
+albumentations==1.3.1
+jpegio>=0.2.4
